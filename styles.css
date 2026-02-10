@@ -1,0 +1,210 @@
+/*  Base  */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  background: #f5f9ff;
+  color: #0a2540;
+  line-height: 1.6;
+}
+
+/*  Top Navigation  */
+header {
+  background: linear-gradient(90deg, #0d6efd, #084298);
+  color: #ffffff;
+  padding: 1.3rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 6px 20px rgba(13, 110, 253, 0.35);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+}
+
+header button {
+  background: #ffffff;
+  color: #0d6efd;
+  border: none;
+  padding: 0.55rem 1.1rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+header button:hover {
+  background: #e7f0ff;
+}
+
+/* Layout  */
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 2rem 1.5rem;
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 2rem;
+}
+
+/*  Form Card */
+.form-section {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 14px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+}
+
+.form-section h2 {
+  margin-top: 0;
+  color: #0d6efd;
+}
+
+form {
+  width: 100%;
+}
+
+.form-group {
+  margin-bottom: 1.3rem;
+}
+
+label,
+p {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+input,
+select,
+button {
+  width: 100%;
+  padding: 0.65rem 0.7rem;
+  border-radius: 8px;
+  border: 1px solid #ccd9f5;
+  margin-top: 0.4rem;
+  font-size: 0.95rem;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.15);
+}
+
+button[type="submit"] {
+  margin-top: 0.8rem;
+  background: #0d6efd;
+  color: #ffffff;
+  border: none;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+}
+
+button[type="submit"]:hover {
+  background: #084298;
+}
+
+/*  Error State  */
+.error {
+  color: #dc3545;
+  font-size: 0.8rem;
+  margin-top: 0.25rem;
+}
+
+/*  Right Panel  */
+.list-section {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 14px;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+}
+
+/*  Filter  */
+.filter-section {
+  margin-bottom: 1.5rem;
+}
+
+.filter-section label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.4rem;
+}
+
+/*  Empty State  */
+#emptyState {
+  text-align: center;
+  color: #6c757d;
+  font-style: italic;
+  padding: 2rem 0;
+}
+
+/*  Participant Cards  */
+.participant {
+  background: #ffffff;
+  padding: 1.3rem;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.participant:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12);
+}
+
+.participant button {
+  width: fit-content;
+  padding: 0.4rem 0.9rem;
+  font-size: 0.85rem;
+  border-radius: 6px;
+}
+
+/*  Priority */
+.priority {
+  border-left: 6px solid #0d6efd;
+  background: #eef4ff;
+}
+
+/* Utilities */
+.hidden {
+  display: none;
+}
+
+/*  Dark Mode  */
+.dark {
+  background: #0b1d39;
+  color: #e9f1ff;
+}
+
+.dark header {
+  background: linear-gradient(90deg, #02142b, #031c3d);
+}
+
+.dark .form-section,
+.dark .list-section,
+.dark .participant {
+  background: #132b4f;
+  color: #e9f1ff;
+}
+
+.dark input,
+.dark select {
+  background: #0b1d39;
+  color: #ffffff;
+  border-color: #3b82f6;
+}
+
+.dark button {
+  background: #3b82f6;
+}

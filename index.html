@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Workshop Registration System</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <h1>Workshop Registration</h1>
+  <button id="themeToggle">Toggle Dark / Light</button>
+</header>
+
+<main>
+
+  <!-- Registration Form -->
+  <section class="form-section">
+    <form id="registrationForm" novalidate>
+
+      <div class="form-group">
+        <label for="fullName">Full Name</label>
+        <input type="text" id="fullName">
+        <small class="error"></small>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="email" id="email">
+        <small class="error"></small>
+      </div>
+
+      <div class="form-group">
+        <label for="workshop">Workshop Type</label>
+        <select id="workshop">
+          <option value="">Select workshop</option>
+          <option>Web Development</option>
+          <option>Artificial Intelligence</option>
+          <option>UI/UX Design</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <p>Experience Level</p>
+        <label><input type="radio" name="experience" value="Beginner"> Beginner</label>
+        <label><input type="radio" name="experience" value="Intermediate"> Intermediate</label>
+        <label><input type="radio" name="experience" value="Advanced"> Advanced</label>
+        <small class="error"></small>
+      </div>
+
+      <div class="form-group">
+        <label>
+          <input type="checkbox" id="agreement">
+          I agree to the Code of Conduct
+        </label>
+        <small class="error"></small>
+      </div>
+
+      <button type="submit">Register</button>
+
+    </form>
+  </section>
+
+  <!-- Filter -->
+  <section class="filter-section">
+    <label for="filter">Filter by Workshop:</label>
+    <select id="filter">
+      <option value="All">All</option>
+      <option>Web Development</option>
+      <option>Artificial Intelligence</option>
+      <option>UI/UX Design</option>
+    </select>
+  </section>
+
+  <!-- Participant List -->
+  <section class="list-section">
+    <p id="emptyState">No participants registered yet</p>
+    <div id="participantList"></div>
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
